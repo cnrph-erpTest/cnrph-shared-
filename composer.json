@@ -1,0 +1,20 @@
+{
+    "name": "cnrph/shared",
+    "description": "Contrats partagés ERP CNRPH",
+    "type": "library",
+    "require": {
+        "php": "8.2"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Cnrph\\Shared\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "LIND",
+            "email": "lindnguepi@gmail.com"
+        }
+    ]
+}
